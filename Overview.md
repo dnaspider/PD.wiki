@@ -2,7 +2,7 @@ Welcome to the PD wiki!
 <pre>
 PD 1.0.1
 Keyboard assist
-Input: A-Z, 0-9 
+Input: A-Z, 0-9, Insert
 
 H + Escape: Toggle visibility
 Scroll lock: Test or repeat
@@ -10,6 +10,7 @@ Scroll lock: Test or repeat
 List box commands:
     Delete: Remove item
     Ctrl + E: Edit
+    Ctrl + V: Add clipboard
 
 Text box commands:
     Ctrl + S: Save
@@ -18,8 +19,11 @@ Text box commands:
     Ctrl + Z: Undo
     Ctrl + Y: Redo
     Double click or tab: Print «»
-    f4: Clear
-    f5: Test selected text or full text
+    F4: Clear
+    F5: Test selected text or full text
+
+Splitter command:
+    Right click: Toggle select
 
 Basic examples:  (three different modes)
 
@@ -93,7 +97,7 @@ Basic examples:  (three different modes)
     «Audio:»	Play .wav and wait to complete
     «stop-audio»
     «yesno:»	Verify ex. «yesno:Continue?»
-    «replace:that|this»	
+    «replace:that|this»	(edit clipboard value)
 
 Master Settings setup: 
     Paste in bottom half of pd.exe.config to user.config to adjust settings
@@ -167,6 +171,12 @@ False
 
     SettingListBoxFontSize
     8.25
+
+    SettingSplitterDistance
+    95
+
+    SettingSplitterWidth
+    15
 
 (Values for fixed size option)
     SettingFixedSize
