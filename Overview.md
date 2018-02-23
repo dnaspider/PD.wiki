@@ -44,6 +44,7 @@ Basic examples:  (three different modes)
     «cb:»	Copy clipboard value. ex. «cb:test»
     «sleep:»	Pause program x milliseconds ex. «sleep:1000» (sleep 1 second)
     «,»		Sleep 77ms
+    «to:»	Timeout ex. «to:1000» (timeout 1 second, press Escape to stop)
     «app:»	App activate. ex. «app:PD»
     «win»«-win»	( «w + Tab» )
     «shift»«-shift»
