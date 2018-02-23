@@ -37,7 +37,7 @@ Basic examples:  (three different modes)
     «t1» Goodbye^a
 
 «» Code list
-    «:»	Sendkeys. Example: «:test+{left 4}»
+    «:»		Sendkeys. Example: «:test+{left 4}»
     «&lt;&lt;»	Print open code bracket (SettingBracketOpen)
     «&gt;&gt;»	Print close bracket
     «iw»	Ignore white space («iw + Tab»)
@@ -101,7 +101,7 @@ Basic examples:  (three different modes)
     «replace:that|this»	(edit clipboard value)
 
 Master Settings setup: 
-    Paste in bottom half of pd.exe.config to user.config to adjust settings
+    Paste in bottom half of pd.exe.config to user.config to tweak settings
     (pd.exe.config -&gt; user.config)
     C:\Users\..\AppData\Local\pd
     Delete pd folder to reset
