@@ -106,7 +106,7 @@ Master Settings setup:
     Delete pd folder to reset
 
 User.config
-(Adjust this if using mode two from above `welc` and would like more input values like `welco` (4) ) 
+(Adjust this if using mode two from above `welc` and would like more input values like `welco` (5) ) 
 SettingCodeLength
 3
 
