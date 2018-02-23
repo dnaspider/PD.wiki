@@ -33,7 +33,7 @@ Basic examples:  (three different modes)
     welcome{left 2}+{left 2}
 
 * Press RCtrl then type `t1` for output `Goodbye`
-    «t1» Goodbye^a
+    «t1»Goodbye
 
 «» Code list
     «:»		Sendkeys. Example: «:test+{left 4}»
