@@ -29,7 +29,7 @@ Basic examples:  (three different modes)
 * Press RCtrl then type `test` for output `Hi!`
     «test-»Hi!
 
-* Type `wel` somewhere to output `Hello` (SettingCodeLength: 3)
+* Type `welc` somewhere to output `ome` (SettingCodeLength: 4)
     welcome{left 2}+{left 2}
 
 * Press RCtrl then type `t1` for output `Goodbye`
@@ -106,7 +106,7 @@ Master Settings setup:
     Delete pd folder to reset
 
 User.config
-(Adjust this if using mode two from above `wel` and would like more input values like `welc` (4) ) 
+(Adjust this if using mode two from above `welc` and would like more input values like `welco` (4) ) 
 SettingCodeLength
 3
 
