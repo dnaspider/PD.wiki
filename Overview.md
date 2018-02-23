@@ -30,7 +30,7 @@ Basic examples:  (three different modes)
     «test-»Hi!
 
 * Type `welc` somewhere to output `ome` (SettingCodeLength: 4)
-    welcome{left 2}+{left 2}
+    welcome«:{left 2}+{left 2}»
 
 * Press RCtrl then type `t1` for output `Goodbye`
     «t1»Goodbye
