@@ -1,6 +1,5 @@
 Welcome to the PD wiki!
-<pre>
-PD 1.0.1
+<pre>PD 1.0.1
 Keyboard assist
 Input: A-Z, 0-9, Insert
 
@@ -18,7 +17,7 @@ Text box commands:
     Ctrl + U: Update
     Ctrl + Z: Undo
     Ctrl + Y: Redo
-    Double click or tab: Print «»
+    Double click or Tab: Print «»
     F4: Clear
     F5: Test selected text or full text
 
