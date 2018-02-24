@@ -1,5 +1,5 @@
 Welcome to the PD wiki!
-<pre>PD 1.0.1
+<pre>PD 1.0.2
 Keyboard assist
 Input: A-Z, 0-9, Insert
 
@@ -24,7 +24,7 @@ Text box commands:
 Splitter command:
     Right click: Toggle select
 
-Basic examples:  (three different modes)
+Basic examples:  (modes)
 
 * Press RCtrl then type `test` for output `Hi!`
     «test-»Hi!
@@ -34,6 +34,9 @@ Basic examples:  (three different modes)
 
 * Press RCtrl then type `t1` for output `Goodbye`
     «t1»Goodbye
+
+* Connect
+    «t2»«t1»
 
 «» Code list
     «:»		Sendkeys. Example: «:test+{left 4}»
