@@ -40,17 +40,23 @@ Basic examples:  (modes)
 
 «» Code list
     «'comments»	
+    «time»	Copy current time to clipboard
+    «Time»	Print current time
+    «time:»	Replace : with value ex. «time:\»
+    «date»	Copy current time to clipboard
+    «Date»	Print current date
+    «date:»	Replace forward slashes with value ex. «date:-»
     «:»		Sendkeys. Example: «:test+{left 4}»
     «&lt;&lt;»	Print open code bracket (SettingBracketOpen)
     «&gt;&gt;»	Print close bracket
     «iw»	Ignore white space («iw + Tab»)
     «cb:»	Copy clipboard value. ex. «cb:test»
     «sleep:»	Pause program x milliseconds ex. «sleep:1000» (sleep 1 second)
-    «,»		Sleep 77ms
+    «,»		Sleep 77ms or «,:1777»
     «to:»	Timeout ex. «to:1000» (timeout 1 second, press Escape to stop)
-    «app:»	App activate. ex. «app:PD»
-    «win»«-win»	( «w + Tab» )
-    «shift»«-shift»
+    «app:»	App activate. ex. «app:PD» (15 second offset)
+    «win»«-win»	( «w + Tab» Auto complete )
+    «shift»«-shift» (press shift, release ex. «shift»«up»«-shift»)
     «alt»«-alt»
     «ctrl»«-ctrl»
     «up»
