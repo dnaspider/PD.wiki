@@ -39,6 +39,7 @@ Basic examples:  (modes)
     «t2»«t1»
 
 «» Code list
+    «'comments»	
     «:»		Sendkeys. Example: «:test+{left 4}»
     «&lt;&lt;»	Print open code bracket (SettingBracketOpen)
     «&gt;&gt;»	Print close bracket
