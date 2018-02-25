@@ -43,7 +43,7 @@ Basic examples:  (modes)
     «time»	Copy current time to clipboard
     «Time»	Print current time
     «time:»	Replace : with value ex. «time:\»
-    «date»	Copy current time to clipboard
+    «date»	Copy current date to clipboard
     «Date»	Print current date
     «date:»	Replace forward slashes with value ex. «date:-»
     «:»		Sendkeys. Example: «:test+{left 4}»
