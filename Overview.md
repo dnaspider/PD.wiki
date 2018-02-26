@@ -122,8 +122,9 @@ Welcome to the PD wiki!
     «stop-audio»
     «yesno:»	Verify ex. «yesno:Continue?»
     «replace:that|this»	(edit clipboard value)
-<h3>Master Settings setup:</h3>
-C:\Users\..\AppData\Local\pd
+<h3>Master Settings:</h3>
+C:\Users\..\AppData\Local\pd\..\..\user.config
+Edit user.config to customize
 Delete pd folder to reset
 <h3>User.config</h3>
 Adjust this if using mode two from above `welc` 
@@ -222,6 +223,6 @@ Customize
     »
 
     SettingBackgroundImage
-    <value>C:\Users\..\Desktop\..jpg</value>
+    &lt;value&gt;C:\Users\..\Desktop\..jpg&lt;/value&gt;
 </pre>
 [Top](https://github.com/dnaspider/PD/wiki/Overview/_edit#pd-12)
