@@ -1,17 +1,17 @@
 Welcome to the PD wiki!
-<pre>PD 1.2
-Keyboard assist
-Input: A-Z, 0-9, Insert
+<pre><h2>PD 1.2</h2>Keyboard assist
+<br/>Input: A-Z, 0-9, Insert
+(PD > input)
+<h3>Interface commands:</h3>
+    H + Escape: Toggle visibility
+    Scroll lock: Test or repeat
 
-H + Escape: Toggle visibility
-Scroll lock: Test or repeat
-
-List box commands:
+<h3>List box commands:</h3>
     Delete: Remove item
     Ctrl + E: Edit
     Ctrl + V: Add clipboard
 
-Text box commands:
+<h3>Text box commands:</h3>
     Ctrl + S: Save
     Ctrl + E: Edit
     Ctrl + U: Update
@@ -21,42 +21,54 @@ Text box commands:
     F4: Clear
     F5: Test selected text or full text
 
-Splitter command:
+<h3>Splitter command:</h3>
     Right click: Toggle select
 
-Basic examples:  (modes)
+<h3>Basic examples:  (modes)</h3>
 
 * Press RCtrl then type `test` for output `Hi!`
-    «test-»Hi!
 
-* Type `welc` somewhere to output `ome` (SettingCodeLength: 4)
-    welcome«:{left 2}+{left 2}»
+    <strong>«test-»Hi!</strong>
 
-* Press RCtrl then type `t1` for output `Goodbye`
-    «t1»Goodbye
+* Type `welc` somewhere to output `ome` 
+  (SettingCodeLength: 4)
+
+    <strong>welcome«:{left 2}+{left 2}»</strong>
+
+* Press RCtrl then type `t1` to 
+  output `Goodbye`
+
+    <strong>«t1»Goodbye</strong>
 
 * Connect
-    «t2»«t1»
 
-«» Code list
+    <strong>«t2»«t1»</strong>
+
+<h3>«» Code list (output)</h3>
     «'comments»	
     «time»	Copy current time to clipboard
     «Time»	Print current time
     «time:»	Replace : with value ex. «time:\»
     «date»	Copy current date to clipboard
     «Date»	Print current date
-    «date:»	Replace forward slashes with value ex. «date:-»
+    «date:»	Replace forward slashes with value 
+                ex. «date:-»
     «:»		Sendkeys. Example: «:test+{left 4}»
-    «&lt;&lt;»	Print open code bracket (SettingBracketOpen)
+    «&lt;&lt;»	Print open code bracket 
+                (SettingBracketOpen)
     «&gt;&gt;»	Print close bracket
-    «iw»	Ignore white space («iw + Tab»)
+    «iw»«-iw»	Ignore white space («iw + Tab»)
     «cb:»	Copy clipboard value. ex. «cb:test»
-    «sleep:»	Pause program x milliseconds ex. «sleep:1000» (sleep 1 second)
+    «sleep:»	Pause program x milliseconds 
+		ex. «sleep:1000» (sleep 1 second)
     «,»		Sleep 77ms or «,:1777»
-    «to:»	Timeout ex. «to:1000» (timeout 1 second, press Escape to stop)
-    «app:»	App activate. ex. «app:PD» (15 second offset)
-    «win»«-win»	( «w + Tab» Auto complete )
-    «shift»«-shift» (press shift, release ex. «shift»«up»«-shift»)
+    «to:»	Timeout ex. «to:1000» Timeout 1
+                second, press Escape to stop
+    «app:»	App activate. ex. «app:PD» 
+                (15 second offset) Escape to stop
+    «win»«-win»	Auto complete: «w + Tab»
+    «shift»«-shift» (press shift, release 
+                ex. «shift»«up»«-shift»)
     «alt»«-alt»
     «ctrl»«-ctrl»
     «up»
@@ -108,46 +120,47 @@ Basic examples:  (modes)
     «stop-audio»
     «yesno:»	Verify ex. «yesno:Continue?»
     «replace:that|this»	(edit clipboard value)
+<h3>Master Settings setup:</h3>
+Paste in bottom half of pd.exe.config to 
+user.config to tweak settings
+(pd.exe.config -&gt; user.config)
+C:\Users\..\AppData\Local\pd
+Delete pd folder to reset
+<h3>User.config</h3>
+Adjust this if using mode two from above `welc` 
+and would like more input values like `welco` (5)
+    SettingCodeLength
+    3
 
-Master Settings setup: 
-    Paste in bottom half of pd.exe.config to user.config to tweak settings
-    (pd.exe.config -&gt; user.config)
-    C:\Users\..\AppData\Local\pd
-    Delete pd folder to reset
-
-User.config
-(Adjust this if using mode two from above `welc` and would like more input values like `welco` (5) ) 
-SettingCodeLength
-3
-
-SettingSpecialKey
-163
 (Right Ctrl key)
+    SettingSpecialKey
+    163
 
-SettingTitleTip
-True
 (PD > )
+    SettingTitleTip
+    True
 
-SettingBracketModeOnlyScan
-False
 (Ignore mode # two)
+    SettingBracketModeOnlyScan
+    False
 
-SettingInterval
-150
 (Frequency)
+    SettingInterval
+    150
 
-SettingDarkMode
-True
+(Interface)
+    SettingDarkMode
+    True
 
-SettingDarkModeText
-Lime
+    SettingDarkModeText
+    Lime
 
-SettingOpacity
-0.9
+    SettingTopMost
+    False
+
 (1 for no opacity)
-
-SettingTopMost
-False
+    SettingOpacity
+    0.9
 
 (Auto saved values when closed)
     SettingHeight
@@ -209,3 +222,4 @@ Customize
     SettingBracketClose
     »
 </pre>
+[Top](https://github.com/dnaspider/PD/wiki/Overview/_edit#pd-12)
