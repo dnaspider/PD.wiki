@@ -1,10 +1,12 @@
 Welcome to the PD wiki!
-<pre><h2>PD 1.2</h2>Keyboard assist
+<pre><h2>PD 1.3</h2>Keyboard assist
 <br/>Input: A-Z, 0-9, Insert
 (PD > input)
 <h3>Interface commands:</h3>
     H + Escape: Toggle visibility
     Scroll lock: Test or repeat
+    Double click: Toggle (if SettingBackgroundImage has value)
+    Ctrl + Double click: Center
 
 <h3>List box commands:</h3>
     Delete: Remove item
@@ -121,9 +123,6 @@ Welcome to the PD wiki!
     «yesno:»	Verify ex. «yesno:Continue?»
     «replace:that|this»	(edit clipboard value)
 <h3>Master Settings setup:</h3>
-Paste in bottom half of pd.exe.config to 
-user.config to tweak settings
-(pd.exe.config -&gt; user.config)
 C:\Users\..\AppData\Local\pd
 Delete pd folder to reset
 <h3>User.config</h3>
@@ -221,5 +220,8 @@ Customize
 
     SettingBracketClose
     »
+
+    SettingBackgroundImage
+    <value>C:\Users\..\Desktop\..jpg</value>
 </pre>
 [Top](https://github.com/dnaspider/PD/wiki/Overview/_edit#pd-12)
