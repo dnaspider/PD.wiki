@@ -127,8 +127,8 @@ C:\Users\..\AppData\Local\pd\..\..\user.config
 Edit user.config to customize
 Delete pd folder to reset
 <h3>User.config</h3>
-Adjust this if using mode two from above `welc` 
-and would like more input values like `welco` (5)
+Adjust this value below if using mode two from above
+`welc` and would like more input values like `welco` (5)
     SettingCodeLength
     3
 
@@ -176,7 +176,8 @@ and would like more input values like `welco` (5)
     78
 
     SettingTextBox
-    
+    Text
+
     SettingListboxSelectedIndex
     -1
 
@@ -200,16 +201,6 @@ and would like more input values like `welco` (5)
 
     SettingSplitterWidth
     15
-
-(Values for fixed size option)
-    SettingFixedSize
-    False
-
-    SettingFixedSizeHeight
-    200
-
-    SettingFixedSizeWidth
-    253
 
 (v1.0.0)
     SettingSendkeysOnlyMode
