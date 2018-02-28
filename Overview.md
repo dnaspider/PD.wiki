@@ -1,5 +1,5 @@
 Welcome to the PD wiki!
-<pre><h2>PD 1.3</h2>Keyboard assist
+<pre><h2>PD 1.3a</h2>Keyboard assist
 <br/>Input: A-Z, 0-9, Insert
 (PD > input)
 <h3>Interface commands:</h3>
@@ -17,6 +17,7 @@ Welcome to the PD wiki!
     Ctrl + S: Save
     Ctrl + E: Edit
     Ctrl + U: Update
+    Ctrl + F: Find
     Ctrl + Z: Undo
     Ctrl + Y: Redo
     Double click or Tab: Print «»
@@ -116,8 +117,13 @@ Welcome to the PD wiki!
     «rh»	Right hold
     «rr»	Right release
     «rp»	Return pointer or «rm»
-    «xy»	Get pointer x y	( «xy + Tab» ) 
-    «audio:»	Play .wav file
+    «xy»	Get pointer x y	( «xy + Tab» )
+                ex. «xy:0-0»
+    «x:»	Move pointer x  ex. «x:100» 
+                (right 100px)
+    «y:»	Move pointer y  ex. «y:-100»
+    «audio:»	Play .wav file ex. 
+                «audio:C:\Users\..\sound.wav»
     «Audio:»	Play .wav and wait to complete
     «stop-audio»
     «yesno:»	Verify ex. «yesno:Continue?»
