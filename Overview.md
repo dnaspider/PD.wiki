@@ -1,5 +1,5 @@
 Welcome to the PD wiki!
-<pre><h2>PD 1.3a</h2>Keyboard assist
+<pre><h2>PD 1.3.1</h2>Keyboard assist
 <br/>Input: A-Z, 0-9, Insert
 (PD > input)
 <h3>Interface commands:</h3>
