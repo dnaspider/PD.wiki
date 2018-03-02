@@ -1,8 +1,9 @@
 Welcome to the PD wiki!
-<pre><h2>PD 1.3.1</h2>Keyboard assist
+<pre><h2>PD v1.3.2</h2>Keyboard assist
 <br/>Input: A-Z, 0-9, Insert
 (PD > input)
 <h3>Interface commands:</h3>
+    Escape: Stop
     H + Escape: Toggle visibility
     Scroll lock: Test or repeat
     Double click: Toggle (if SettingBackgroundImage has value)
@@ -62,6 +63,7 @@ Welcome to the PD wiki!
     «&gt;&gt;»	Print close bracket
     «iw»«-iw»	Ignore white space («iw + Tab»)
     «cb:»	Copy clipboard value. ex. «cb:test»
+    «minute:»	Pause program x minutes 
     «sleep:»	Pause program x milliseconds 
 		ex. «sleep:1000» (sleep 1 second)
     «,»		Sleep 77ms or «,:1777»
@@ -153,6 +155,9 @@ Adjust this value below if using mode two from above
 (Frequency)
     SettingInterval
     150
+
+    SettingInfiniteLoop
+    False
 
 (Interface)
     SettingDarkMode
