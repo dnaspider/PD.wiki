@@ -5,9 +5,14 @@ Welcome to the PD wiki!
 <h3>Interface commands:</h3>
     Escape: Stop
     H + Escape: Toggle visibility
-    Scroll lock: Test or repeat
     Double click: Toggle (if SettingBackgroundImage has value)
     Ctrl + Double click: Center
+    Scroll Lock: Test or repeat 
+    
+    Scroll lock caution: 
+    If Compatibility, Run this program
+    as an administrator, press Scroll
+    Lock again to unlock loop ex. «v-»🗽
 
 <h3>List box commands:</h3>
     Delete: Remove item
