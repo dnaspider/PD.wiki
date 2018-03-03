@@ -63,10 +63,11 @@ Welcome to the PD wiki!
     «&gt;&gt;»	Print close bracket
     «iw»«-iw»	Ignore white space («iw + Tab»)
     «cb:»	Copy clipboard value. ex. «cb:test»
-    «minute:»	Pause program x minutes 
-    «sleep:»	Pause program x milliseconds 
+    «sleep:»	Pause program x ms, Esc to stop
 		ex. «sleep:1000» (sleep 1 second)
-    «,»		Sleep 77ms or «,:1777»
+    «Sleep:»	Pause program x milliseconds
+    «,»		Sleep 77ms or «,:» ex. «,:1777»
+    «minute:»	Pause program x minutes, Esc to stop
     «to:»	Timeout ex. «to:1000» Timeout 1
                 second, press Escape to stop
     «app:»	App activate. ex. «app:PD» 
