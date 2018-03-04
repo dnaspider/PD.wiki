@@ -1,7 +1,26 @@
-Welcome to the PD wiki!
+Welcome to the PD wiki!<br/>
+![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
 <pre><h2>PD v1.3.3</h2>Keyboard assist
 <br/>Input: A-Z, 0-9, Insert
 (PD > input)
+<h3>Basic examples:  (modes)</h3>
+* Press RCtrl then type `test` for output `Hi!`
+
+    <strong>«test-»Hi!</strong>
+
+* Type `welc` somewhere to output `ome` 
+  (SettingCodeLength: 4)
+
+    <strong>welcome«:{left 2}+{left 2}»</strong>
+
+* Press RCtrl then type `t1` to 
+  output `Goodbye`
+
+    <strong>«t1»Goodbye</strong>
+
+* Connect
+
+    <strong>«t2»«t1»«ctrl»a«-ctrl»</strong>
 <h3>Interface commands:</h3>
     Escape: Stop
     H + Escape: Toggle visibility
@@ -27,31 +46,12 @@ Welcome to the PD wiki!
     Ctrl + Z: Undo
     Ctrl + Y: Redo
     Double click or Tab: Print «»
+    Double click empty text box: Print PD > input
     F4: Clear
     F5: Test selected text or full text
 
 <h3>Splitter command:</h3>
     Right click: Toggle select
-
-<h3>Basic examples:  (modes)</h3>
-
-* Press RCtrl then type `test` for output `Hi!`
-
-    <strong>«test-»Hi!</strong>
-
-* Type `welc` somewhere to output `ome` 
-  (SettingCodeLength: 4)
-
-    <strong>welcome«:{left 2}+{left 2}»</strong>
-
-* Press RCtrl then type `t1` to 
-  output `Goodbye`
-
-    <strong>«t1»Goodbye</strong>
-
-* Connect
-
-    <strong>«t2»«t1»</strong>
 
 <h3>«» Code list (output)</h3>
     «'comments»	
