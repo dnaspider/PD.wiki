@@ -1,6 +1,6 @@
 Welcome to the PD wiki!<br/>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
-<pre><h2>PD v1.3.3</h2>Keyboard assist
+<pre><h2>PD v1.3.4</h2>Keyboard assist
 <br/>Input: A-Z, 0-9, Insert
 (PD > input)
 <h3>Basic examples:  (modes)</h3>
@@ -77,6 +77,7 @@ Welcome to the PD wiki!<br/>
                 second, press Escape to stop
     «app:»	App activate. ex. «app:PD» 
                 (15 second offset) Escape to stop
+    «App:»	App activate
     «win»«-win»	Auto complete: «w + Tab»
     «shift»«-shift» (press shift, release 
                 ex. «shift»«up»«-shift»)
