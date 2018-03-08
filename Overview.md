@@ -29,9 +29,8 @@ Welcome to the PD wiki!<br/>
     Scroll Lock: Test or repeat 
     
     ⚠ Scroll lock caution: 
-    If Compatibility, Run this program
-    as an administrator, press Scroll
-    Lock again to unlock loop ex. «v-»🗽
+    Hold Escape & press Scroll Lock
+    again to unlock loop ex. «v-»🗽
 
 <h3>List box commands:</h3>
     Delete: Remove item
