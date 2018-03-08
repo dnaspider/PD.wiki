@@ -28,7 +28,7 @@ Welcome to the PD wiki!<br/>
     Ctrl + Double click: Center
     Scroll Lock: Test or repeat 
     
-    Scroll lock caution: 
+    ⚠ Scroll lock caution: 
     If Compatibility, Run this program
     as an administrator, press Scroll
     Lock again to unlock loop ex. «v-»🗽
