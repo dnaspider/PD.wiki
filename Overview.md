@@ -21,6 +21,11 @@ Welcome to the PD wiki!<br/>
 * Connect
 
     <strong>«t2»«t1»«ctrl»a«-ctrl»</strong>
+
+* Administrator
+
+    pd.exe Properties > Compatibility >
+    Run this program as an administrator
 <h3>Interface commands:</h3>
     Escape: Stop
     H + Escape: Toggle visibility
