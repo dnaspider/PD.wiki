@@ -241,4 +241,4 @@ Customize
     SettingIcon  (> v1.3.4)
     &lt;value&gt;C:\Users\..\..\.ico&lt;/value&gt;
 </pre>
-[Top](https://github.com/dnaspider/PD/wiki/Overview/_edit#pd-12)
+[Top](https://github.com/dnaspider/PD/wiki/Overview)
