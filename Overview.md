@@ -1,6 +1,6 @@
 Welcome to the PD wiki!<br/>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
-<pre><h2>PD v1.3.4</h2>Keyboard assist
+<pre><h2>PD v1.3.5</h2>Keyboard assist
 <br/>Input: A-Z, 0-9, Insert
 (PD > input)
 <h3>Basic examples:  (modes)</h3>
@@ -238,7 +238,7 @@ Customize
     SettingBackgroundImage
     &lt;value&gt;C:\Users\..\..\.jpg&lt;/value&gt;
 
-    SettingIcon  (> v1.3.4)
+    SettingIcon
     &lt;value&gt;C:\Users\..\..\.ico&lt;/value&gt;
 </pre>
 [Top](https://github.com/dnaspider/PD/wiki/Overview)
