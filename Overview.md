@@ -180,6 +180,9 @@ Adjust this value below if using mode two from above
     SettingTopMost
     False
 
+    SettingWordWrap (> v1.3.5)
+    False
+
 (1 for no opacity)
     SettingOpacity
     0.9
@@ -240,5 +243,9 @@ Customize
 
     SettingIcon
     &lt;value&gt;C:\Users\..\..\.ico&lt;/value&gt;
+
+    SettingTitleText (> v1.3.5)
+    &lt;value&gt;PD&lt;/value&gt;
+
 </pre>
 [Top](https://github.com/dnaspider/PD/wiki/Overview)
