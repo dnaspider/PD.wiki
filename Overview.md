@@ -53,6 +53,7 @@ Welcome to the PD wiki!<br/>
     Double click empty text box: Print PD > input
     F4: Clear
     F5: Test selected text or full text
+    Toggle on/off: ' (Single quote, Backspace)  (> v1.3.5)
 
 <h3>Splitter command:</h3>
     Right click: Toggle select
