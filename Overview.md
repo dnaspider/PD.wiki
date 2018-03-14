@@ -4,7 +4,8 @@ Welcome to the PD wiki!<br/>
 <br/>Input: A-Z, 0-9, Insert
 (PD > input)
 <h3>Basic examples:  (modes)</h3>
-* Press RCtrl then type `test` for output `Hi!`
+* Save code below then press <strong>Right Ctrl</strong> (RCtrl), <strong>release</strong>, then type <strong>test</strong> for output `Hi!`
+  (After pressing RCtrl, title bar will show « then type test)
 
     <strong>«test-»Hi!</strong>
 
@@ -12,6 +13,17 @@ Welcome to the PD wiki!<br/>
   (SettingCodeLength: 4)
 
     <strong>welcome«:{left 2}+{left 2}»</strong>
+    
+  - RCtrl, W
+    <strong>«w»elcome«left*2»«shift»«left*2»«-shift»</strong>
+  
+  - With white space  (> v1.3.5)
+    <strong>«w»elcome‹
+        «left*2»
+        «shift»
+            «left*2»
+        «-shift»
+    ›</strong>
 
 * Press RCtrl then type `t1` to 
   output `Goodbye`
@@ -20,7 +32,7 @@ Welcome to the PD wiki!<br/>
 
 * Connect
 
-    <strong>«t2»«t1»«ctrl»a«-ctrl»</strong>
+    <strong>«t2»«t1»«ctrl»a«-ctrl»«'print goodbye and select all»</strong>
 
 * Administrator
 
@@ -29,6 +41,7 @@ Welcome to the PD wiki!<br/>
 <h3>Interface commands:</h3>
     Escape: Stop
     H + Escape: Toggle visibility
+    X + Escape: Get «xy:» (clipboard)  (> v1.3.5)
     Double click: Toggle (if SettingBackgroundImage has value)
     Ctrl + Double click: Center
     Scroll Lock: Test or repeat 
@@ -72,6 +85,7 @@ Welcome to the PD wiki!<br/>
                 (SettingBracketOpen)
     «&gt;&gt;»	Print close bracket
     «iw»«-iw»	Ignore white space («iw + Tab»)
+    «ws + Tab»  Ignore white space  (> v1.3.5)
     «cb:»	Copy clipboard value. ex. «cb:test»
     «sleep:»	Pause program x ms, Esc to stop
 		ex. «sleep:1000» (sleep 1 second)
@@ -238,6 +252,15 @@ Customize
 
     SettingBracketClose
     »
+
+    SettingIgnoreWhiteSpaceOpen  (> v1.3.5)
+    ‹
+
+    SettingIgnoreWhiteSpaceClose  (> v1.3.5)
+    ›
+
+    SettingInsertSymbol  (> v1.3.5)
+    į
 
     SettingBackgroundImage
     &lt;value&gt;C:\Users\..\..\.jpg&lt;/value&gt;
