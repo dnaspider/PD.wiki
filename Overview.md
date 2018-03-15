@@ -1,6 +1,6 @@
 Welcome to the PD wiki!<br/>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
-<pre><h2>PD v1.3.5</h2>Keyboard assist
+<pre><h2>PD v1.3.7</h2>Keyboard assist
 <br/>Input: A-Z, 0-9, Insert
 (PD > input)
 <h3>Basic examples:  (modes)</h3>
@@ -17,7 +17,7 @@ Welcome to the PD wiki!<br/>
   - RCtrl, W
     <strong>«w»elcome«left*2»«shift»«left*2»«-shift»</strong>
   
-  - With white space  (> v1.3.5)
+  - With white space
     <strong>«w»elcome‹
         «left*2»
         «shift»
@@ -41,7 +41,7 @@ Welcome to the PD wiki!<br/>
 <h3>Interface commands:</h3>
     Escape: Stop
     H + Escape: Toggle visibility
-    X + Escape: Get «xy:» (clipboard)  (> v1.3.5)
+    X + Escape: Get «xy:» (clipboard)
     Double click: Toggle (if SettingBackgroundImage has value)
     Ctrl + Double click: Center
     Scroll Lock: Test or repeat 
@@ -66,7 +66,7 @@ Welcome to the PD wiki!<br/>
     Double click empty text box: Print PD > input
     F4: Clear
     F5: Test selected text or full text
-    Toggle on/off: ' (Single quote, Backspace)  (> v1.3.5)
+    Toggle on/off: ' (Single quote, Backspace)
 
 <h3>Splitter command:</h3>
     Right click: Toggle select
@@ -85,7 +85,7 @@ Welcome to the PD wiki!<br/>
                 (SettingBracketOpen)
     «&gt;&gt;»	Print close bracket
     «iw»«-iw»	Ignore white space («iw + Tab»)
-    «ws + Tab»  Ignore white space  (> v1.3.5)
+    «ws + Tab»  Ignore white space
     «cb:»	Copy clipboard value. ex. «cb:test»
     «sleep:»	Pause program x ms, Esc to stop
 		ex. «sleep:1000» (sleep 1 second)
@@ -195,7 +195,7 @@ Adjust this value below if using mode two from above
     SettingTopMost
     False
 
-    SettingWordWrap (> v1.3.5)
+    SettingWordWrap
     False
 
 (1 for no opacity)
@@ -253,13 +253,13 @@ Customize
     SettingBracketClose
     »
 
-    SettingIgnoreWhiteSpaceOpen  (> v1.3.5)
+    SettingIgnoreWhiteSpaceOpen
     ‹
 
-    SettingIgnoreWhiteSpaceClose  (> v1.3.5)
+    SettingIgnoreWhiteSpaceClose
     ›
 
-    SettingInsertSymbol  (> v1.3.5)
+    SettingInsertSymbol
     į
 
     SettingBackgroundImage
