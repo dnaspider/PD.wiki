@@ -1,8 +1,8 @@
-Welcome to the PD wiki!<br/>
+<pre><h2>PD v1.3.7</h2></pre>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
-<pre><h2>PD v1.3.7</h2>Keyboard assist
-<br/>Input: A-Z, 0-9, Insert
-(PD > input)
+<pre>Keyboard assist
+<br/>(PD > input)
+Input: A-Z, 0-9, Insert, Right Ctrl
 <h3>Basic examples:  (modes)</h3>
 * Save code below then press <strong>Right Ctrl</strong> (RCtrl), <strong>release</strong>, then type <strong>test</strong> for output `Hi!`
   (After pressing RCtrl, title bar will show « then type test)
