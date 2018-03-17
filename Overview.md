@@ -98,6 +98,8 @@ Welcome to the PD wiki!<br/>
                 (15 second offset) Escape to stop
     «App:»	App activate
     «win»«-win»	Auto complete: «w + Tab»
+    «wr + Tab»  Run template ex. «win»r«-win»«app:run»cmd«enter»  (> v1.3.7)
+    «se + Tab»  Open AppData (exe settings)  (> v1.3.7)
     «shift»«-shift» (press shift, release 
                 ex. «shift»«up»«-shift»)
     «alt»«-alt»
