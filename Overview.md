@@ -168,7 +168,7 @@ Adjust this value below if using mode two from above
     SettingCodeLength
     3
 
-(Right Ctrl key)
+(Right Ctrl key: « )
     SettingSpecialKey
     163
 
@@ -176,8 +176,12 @@ Adjust this value below if using mode two from above
     SettingTitleTip
     True
 
-(Ignore mode # two)
+(PD > «good )
     SettingBracketModeOnlyScan
+    False
+
+(PD > good )
+    SettingSendkeysOnlyMode
     False
 
 (Frequency)
@@ -198,7 +202,7 @@ Adjust this value below if using mode two from above
     False
 
     SettingWordWrap
-    False
+    True
 
 (1 for no opacity)
     SettingOpacity
@@ -244,10 +248,6 @@ Adjust this value below if using mode two from above
     SettingSplitterWidth
     15
 
-(v1.0.0)
-    SettingSendkeysOnlyMode
-    False
-
 Customize 
     SettingBracketOpen
     «
@@ -270,7 +270,7 @@ Customize
     SettingIcon
     &lt;value&gt;C:\Users\..\..\.ico&lt;/value&gt;
 
-    SettingTitleText (> v1.3.5)
+    SettingTitleText
     &lt;value&gt;PD&lt;/value&gt;
 
 </pre>
