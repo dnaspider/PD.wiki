@@ -1,4 +1,4 @@
-<pre><h2>PD v1.3.7</h2></pre>
+<pre><h2>PD v1.3.9</h2></pre>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
 <pre>Keyboard assist
 <br/>(PD > input)
@@ -98,8 +98,8 @@ Input: A-Z, 0-9, Insert, Right Ctrl
                 (15 second offset) Escape to stop
     «App:»	App activate
     «win»«-win»	Auto complete: «w + Tab»
-    «wr + Tab»  Run template ex. «win»r«-win»«app:run»cmd«enter»  (> v1.3.7)
-    «se + Tab»  Open AppData (exe settings)  (> v1.3.7)
+    «wr + Tab»  Run template ex. «win»r«-win»«app:run»cmd«enter»
+    «se + Tab»  Open AppData (exe settings)
     «shift»«-shift» (press shift, release 
                 ex. «shift»«up»«-shift»)
     «alt»«-alt»
