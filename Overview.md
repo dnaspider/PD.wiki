@@ -53,6 +53,8 @@ Input: A-Z, 0-9, Insert, Right Ctrl
 <h3>List box commands:</h3>
     Delete: Remove item
     Ctrl + E: Edit
+    Ctrl + X: Cut selected item to clipboard  (> v1.3.9)
+    Ctrl + C: Copy
     Ctrl + V: Add clipboard
 
 <h3>Text box commands:</h3>
@@ -62,6 +64,7 @@ Input: A-Z, 0-9, Insert, Right Ctrl
     Ctrl + F: Find
     Ctrl + Z: Undo
     Ctrl + Y: Redo
+    Ctrl + Tab: List focus
     Double click or Tab: Print «»
     Double click empty text box: Print PD > input
     F4: Clear
