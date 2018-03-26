@@ -1,4 +1,4 @@
-<pre><h2>PD v1.3.11</h2></pre>
+<pre><h2>PD v1.3.12</h2></pre>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
 <pre><h3>Description:</h3>
     Keyboard assist
