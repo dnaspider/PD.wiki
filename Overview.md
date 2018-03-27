@@ -89,8 +89,8 @@
 «Date»	                Print current date
 «date:»	                Replace forward slashes with value ex. «date:-»
 «:»                     Sendkeys. Example: «:test+{left 4}»
-«<<»	                Print open code bracket (SettingBracketOpen)
-«>>»	                Print close bracket
+«&lt;&lt;»	                Print open code bracket (SettingBracketOpen)
+«&gt;&gt;»	                Print close bracket
 «iw»«-iw»               Ignore white space («iw + Tab»)
 «ws + Tab»              Ignore white space
 «cb:»	                Copy clipboard value. ex. «cb:test»
