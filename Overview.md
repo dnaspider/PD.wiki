@@ -58,7 +58,7 @@
     Scroll Lock:        Test selected text, text box text, or repeat 
     
     ⚠ Scroll lock caution: 
-    Unlock loop:     Press <strong>Scroll Lock</strong> again or <strong>Escape + Scroll Lock</strong>  (ex. «v-»🗽)
+    Unlock loop:        Press <strong>Scroll Lock</strong> again or <strong>Escape + Scroll Lock</strong>  (ex. «v-»🗽)
 <h3>List box commands:</h3>
     Delete:             Remove item
     Ctrl + E:           Edit
