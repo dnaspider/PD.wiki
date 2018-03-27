@@ -81,6 +81,7 @@
 <h3>Splitter command:</h3>
     Right click:        Toggle select
 <h3>«» Code list (output)</h3>
+«code» Auto complete:   Tab, C (First or first and second letter), Tab
 «'comments»	
 «time»	                Copy current time to clipboard
 «Time»	                Print current time
@@ -104,7 +105,7 @@
 «win»«-win»             Auto complete: «w + Tab»
 «wr + Tab»              Run template ex. «win»r«-win»«app:run»cmd«enter»
 «se + Tab»              Open AppData (pd.exe settings)
-«shift»«-shift»         (press shift, release ex. «shift»«up»«-shift»)
+«shift»«-shift»         (press shift, release ex. «shift»«up»«-shift» | Auto complete: Tab, S, Tab)
 «alt»«-alt»
 «ctrl»«-ctrl»
 «up»
