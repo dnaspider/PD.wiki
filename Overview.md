@@ -82,6 +82,7 @@
     Right click:        Toggle select
 <h3>«» Code list (output)</h3>
 «code» Auto complete:   Tab, C (First or first and second letter), Tab
+
 «'comments»	
 «time»	                Copy current time to clipboard
 «Time»	                Print current time
