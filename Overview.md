@@ -193,7 +193,7 @@ If set to true all bracket codes are ignored. True example: PD > good{bs 4}Legac
 
 Right Ctrl key: « 
     <strong>SettingSpecialKey
-    163
+    RControlKey (> 1.3.12)
 
     SettingBracketOpen
     «
