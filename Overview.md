@@ -1,4 +1,4 @@
-<pre><h2>PD v1.3.12</h2></pre>
+<pre><h2>PD v1.3.13</h2></pre>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
 <pre><h3>Description:</h3>
     Keyboard assist
@@ -7,6 +7,7 @@
     0-9
     Insert
     Right Ctrl
+    Space
 <h3>Basic examples:  (modes)</h3>
 * Bracket mode: Save code below then press <strong>Right Ctrl</strong> (RCtrl), <strong>release</strong>, then type <strong>test</strong> (PD > input) for output: <strong>Hi!</strong>
   (After pressing <strong>RCtrl</strong>, title bar text will show <strong>«</strong> then type <strong>test</strong> | PD > «test )
@@ -193,7 +194,7 @@ If set to true all bracket codes are ignored. True example: PD > good{bs 4}Legac
 
 Right Ctrl key: « 
     <strong>SettingSpecialKey
-    RControlKey (> 1.3.12)
+    RControlKey
 
     SettingBracketOpen
     «
