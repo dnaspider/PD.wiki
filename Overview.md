@@ -8,7 +8,6 @@
     Insert
     Space
     Tab
-    Escape
     Right Ctrl
 <h3>Basic examples:  (modes)</h3>
 * Bracket mode: Save code below then press <strong>Right Ctrl</strong> (RCtrl), <strong>release</strong>, then type <strong>test</strong> (PD > input) for output: <strong>Hi!</strong>
