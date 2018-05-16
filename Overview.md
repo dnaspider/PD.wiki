@@ -1,13 +1,15 @@
-<pre><h2>PD v1.3.14</h2></pre>
+<pre><h2>PD v1.3.15</h2></pre>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
 <pre><h3>Description:</h3>
-    Keyboard assist
+    Virtual keyboard assist
 <h3>PD > input:</h3>
     A-Z
     0-9
     Insert
-    Right Ctrl
     Space
+    Tab
+    Escape
+    Right Ctrl
 <h3>Basic examples:  (modes)</h3>
 * Bracket mode: Save code below then press <strong>Right Ctrl</strong> (RCtrl), <strong>release</strong>, then type <strong>test</strong> (PD > input) for output: <strong>Hi!</strong>
   (After pressing <strong>RCtrl</strong>, title bar text will show <strong>«</strong> then type <strong>test</strong> | PD > «test )
