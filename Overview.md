@@ -10,13 +10,16 @@
     Tab
     Right Ctrl
 <h3>Basic examples:  (modes)</h3>
-* Bracket mode: Save code below then press <strong>Right Ctrl</strong> (RCtrl), <strong>release</strong>, then type <strong>test</strong> (PD > input) for output: <strong>Hi!</strong>
-  (After pressing <strong>RCtrl</strong>, title bar text will show <strong>«</strong> then type <strong>test</strong> | PD > «test )
+* Bracket mode with auto backspace: Press <strong>Tab</strong> in the text box to auto print <strong>«»</strong>, type <strong>test-</strong>, press <strong>right</strong>, type <strong>Hi!</strong>,
+  and press <strong>Ctrl + S</strong> to save to the list box. After the code is saved to the list box, press <strong>Right Ctrl</strong> (RCtrl), <strong>release</strong>,
+  then type <strong>test</strong> (PD > input) for output: <strong>Hi!</strong>
+  (After pressing <strong>RCtrl</strong>, title bar text will show <strong>«</strong> Now type <strong>test</strong> to run the code | PD > «test | the minus sign will auto
+  backspace the amount of characters between <strong>«-</strong>)
 
     <strong>«test-»Hi!</strong>
 
 
-* Non bracket mode: Type <strong>welc</strong> somewhere to output <strong>ome</strong> (SettingCodeLength: 4)
+* Non bracket mode: Add code below to the list box then type <strong>welc</strong> somewhere to output <strong>ome</strong> (SettingCodeLength: 4)
 
     <strong>welcome«:{left 2}+{left 2}»</strong>
     
