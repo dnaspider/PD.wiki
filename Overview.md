@@ -1,7 +1,7 @@
 <pre><h2>PD v1.3.17</h2></pre>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
 <pre><h3>Description:</h3>
-    Virtual keyboard assist
+    Virtual keyboard assist; Keyboard program.
 <h3>PD > input:</h3>
     A-Z
     0-9
@@ -13,14 +13,14 @@
 <h3>Basic examples:  (modes)</h3>
 * Bracket mode with auto backspace: Press <strong>Tab</strong> in the text box to auto print <strong>«»</strong>, type <strong>test-</strong>, press <strong>right</strong>, type <strong>Hi!</strong>,
   and press <strong>Ctrl + S</strong> to save to the list box. After the code is saved to the list box, press <strong>Right Ctrl</strong> (RCtrl), <strong>release</strong>,
-  then type <strong>test</strong> (PD > input) for output: <strong>Hi!</strong>
-  (After pressing <strong>RCtrl</strong>, title bar text will show <strong>«</strong> Now type <strong>test</strong> to run the code | PD > «test | the minus sign will auto
-  backspace the amount of characters between <strong>«-</strong>)
+  then type <strong>test</strong> for output: <strong>Hi!</strong>
+  ⚠ After pressing <strong>RCtrl</strong>, title bar text will show <strong>«</strong> symbol. Now type <strong>test</strong> to run the code.
+  PD > «test (this is your PD > input). Minus sign means auto backspace text between <strong>«</strong> and <strong>-</strong> characters.
 
     <strong>«test-»Hi!</strong>
 
 
-* Non bracket mode: Add code below to the list box then type <strong>welc</strong> somewhere to output <strong>ome</strong> (SettingCodeLength: 4)
+* Non bracket mode: Save code below to the list box then type <strong>welc</strong> somewhere to output <strong>ome</strong> (SettingCodeLength: 4)
 
     <strong>welcome«:{left 2}+{left 2}»</strong>
     
@@ -40,12 +40,12 @@
     ›</strong>
 
 
-* Bracket mode: Press <strong>RCtrl</strong> then type <strong>t1</strong> to output <strong>Goodbye</strong>
+* Bracket mode: Save code below to the list box then press <strong>RCtrl</strong> then type <strong>t1</strong> to output <strong>Goodbye</strong>
 
     <strong>«t1»Goodbye</strong>
 
 
-* Connect Mode: Press <strong>RCtrl</strong> then type <strong>t2</strong> for output
+* Connect Mode: Save code below to the list box then press <strong>RCtrl</strong> then type <strong>t2</strong> for output
 
     <strong>«t2»«t1»«ctrl»a«-ctrl»«'print goodbye and select all»</strong>
 
@@ -87,7 +87,7 @@
 <h3>Splitter command:</h3>
     Right click:        Toggle select
 <h3>«» Code list (output)</h3>
-«code» Auto complete:   Tab, C (First or first and second letter), Tab
+«code» Auto complete:   <strong>Tab</strong>, <strong>C</strong> (First or first and second letter), <strong>Tab</strong>
 
 «'comments»	
 «time»	                Copy current time to clipboard
