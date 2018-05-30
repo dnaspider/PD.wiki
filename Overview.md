@@ -1,4 +1,4 @@
-<pre><h2>PD v1.3.15</h2></pre>
+<pre><h2>PD v1.3.16</h2></pre>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
 <pre><h3>Description:</h3>
     Virtual keyboard assist
@@ -8,7 +8,8 @@
     Insert
     Space
     Tab
-    Right Ctrl
+    Right Ctrl:    «        (SettingSpecialKey)
+    Scroll:        Repeat   (SettingRepeatKey)
 <h3>Basic examples:  (modes)</h3>
 * Bracket mode with auto backspace: Press <strong>Tab</strong> in the text box to auto print <strong>«»</strong>, type <strong>test-</strong>, press <strong>right</strong>, type <strong>Hi!</strong>,
   and press <strong>Ctrl + S</strong> to save to the list box. After the code is saved to the list box, press <strong>Right Ctrl</strong> (RCtrl), <strong>release</strong>,
@@ -110,7 +111,7 @@
 «App:»	                App activate
 «win»«-win»             Auto complete: «w + Tab»
 «wr + Tab»              Run template ex. «win»r«-win»«app:run»cmd«enter»
-«se + Tab»              Open AppData (pd.exe settings)
+«se + Tab»              Open AppData (<strong>pd.exe settings</strong>)
 «shift»«-shift»         (press shift, release ex. «shift»«up»«-shift» | Auto complete: Tab, S, Tab)
 «alt»«-alt»
 «ctrl»«-ctrl»
@@ -199,6 +200,9 @@ If set to true all bracket codes are ignored. True example: PD > good{bs 4}Legac
 Right Ctrl key: « 
     <strong>SettingSpecialKey
     RControlKey
+
+    SettingRepeatKey
+    Scroll </strong>(scroll lock key)<strong>
 
     SettingBracketOpen
     «
