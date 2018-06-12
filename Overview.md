@@ -40,21 +40,20 @@
     ›</strong>
 
 
-* Bracket mode: Save code below to the list box then press <strong>RCtrl</strong> then type <strong>t1</strong> to output <strong>Goodbye</strong>
+* Bracket mode: Save code below to the list box. Press <strong>RCtrl</strong> then type <strong>t1</strong> to output <strong>Goodbye</strong>
 
     <strong>«t1»Goodbye</strong>
 
 
-* Open Close Bracket mode scan: Save code below to the list box then press <strong>RCtrl</strong> type <strong>pd</strong> 
-  then press <strong>RCtrl</strong> quickly to output <strong>Hello out there in TV land.</strong>
+* Open Close Bracket mode scan: Save code below to the list box. Press <strong>RCtrl</strong>, type <strong>pd</strong>, 
+  then press <strong>RCtrl</strong> quickly to output: <strong>Hello out there in TV land.</strong>
   ⚠ SettingOpenCloseBracketModeScan must be set to True
-  ⚠ Not recommended if SettingBracketKey is set to RCtrl but will work if press quickly (change SettingBracketKey to something other than a shift or ctrl key. ex. F4)
+  ⚠ Not recommended if SettingBracketKey is set to RCtrlKey but will work if press quickly. (Change SettingBracketKey to something other than a Shift or Ctrl key. ex. F4)
 
     <strong>«pd-»Hello out there in TV land.</strong>
 
 
-
-* Connect Mode: Save code below to the list box then press <strong>RCtrl</strong> then type <strong>t2</strong> for output
+* Connect Mode: Save code below to the list box. Press <strong>RCtrl</strong> then type <strong>t2</strong> for output
 
     <strong>«t2»«t1»«ctrl»a«-ctrl»«'print goodbye and select all»</strong>
 
@@ -105,7 +104,7 @@
 «date»	                Copy current date to clipboard
 «Date»	                Print current date
 «date:»	                Replace forward slashes with value ex. «date:-»
-«:»                     Sendkeys. Example: «:test+{left 4}»
+«:»                     <a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.sendkeys" title="Sendkeys list">Sendkeys</a>. Example: «:test+{left 4}»
 «&lt;&lt;»	                Print open code bracket (SettingBracketOpen)
 «&gt;&gt;»	                Print close bracket
 «iw»«-iw»               Ignore white space («iw + Tab»)
@@ -187,34 +186,56 @@ pd.appx user.config location:
 
 Reset:
     Close program, delete pd folder or user.config, then reopen program
-<h3>User.config</h3>
-(Customize)
-Show program title text: `PD > input`
-    <strong>SettingTitleTip
-    True</strong>
-
-If set to false `PD > input` will scan both bracket mode: `PD > «good` and non bracket mode: `PD > good`.
-If set to true ignore `PD > good` and only scan `PD > «customshortcut`
+<h3>User.config</h3>Customize options (modes):
     <strong>SettingBracketModeOnlyScan
-    False</strong>
+    False  </strong>(If set to False, `PD > input` will scan both bracket mode: `PD > «good` and non bracket mode: `PD > good`.  If set to True, ignore `PD > good` and only scan `PD > «customshortcut`)</strong>
 
-Adjust this value below if using mode two from above `welc` and would like more input values like `welco` (5)
     <strong>SettingCodeLength
-    3</strong>
+    3  </strong>(Adjust this value if using non bracket mode from above `welc` example and would like more input values like `welco` (5) for your shortcut code)<strong>
 
-If set to true all bracket codes are ignored. True example: PD > good{bs 4}Legacy mode | «good»{bs 4}Legacy code here only
-    <strong>SettingSendkeysOnlyMode
-    False</strong>
+    SettingOpenCloseBracketModeScan
+    False</strong>  (If set to True, press BracketKey (RCtrl), type your shortcut «code-», now press BracketKey to scan/run)<strong>
 
-Right Ctrl key: « 
-    <strong>SettingBracketKey
+    SettingSendkeysOnlyMode
+    False</strong>  (If set to True, all bracket codes are ignored after the shortcut. True examples: good{bs 4}Legacy mode. Or: «good»{bs 4}Legacy code here only. No brackets, only sendkeys.)
+
+Customize input values: 
+    <strong>SettingBracketKey  </strong>(Right Ctrl Key on the keyboard will initiate bracket mode scan: PD > « )<strong>
     RControlKey  </strong>(<a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">List</a>)<strong>
 
     SettingRepeatKey
     Scroll </strong>(scroll lock key)<strong>
 
-    SettingOpenCloseBracketModeScan
-    False </strong>(if set to True, press Rctrl, type the «code», now press Rctrl to scan/run)<strong>
+    SettingInsertSymbol  </strong>(insert key)<strong>
+    į</strong>
+
+Interface:
+    <strong>SettingTitleText
+    &lt;value&gt;PD&lt;/value&gt;
+
+    SettingTitleTip  </strong>(Show input text in programs title bar: `PD > input`)<strong>
+    True
+
+    SettingBackgroundImage
+    &lt;value&gt;C:\Users\..\..\.jpg&lt;/value&gt;  </strong>(.png, .jpg, .gif, etc.)<strong>
+
+    SettingIcon
+    &lt;value&gt;C:\Users\..\..\.ico&lt;/value&gt;
+
+    SettingDarkMode
+    True
+
+    SettingDarkModeText
+    Lime
+
+    SettingTopMost
+    False
+
+    SettingWordWrap
+    True
+
+    SettingOpacity
+    0.9  </strong>(1 for no opacity)</strong><strong>
 
     SettingBracketOpen
     «
@@ -226,45 +247,16 @@ Right Ctrl key: «
     ‹
 
     SettingIgnoreWhiteSpaceClose
-    ›
+    ›</strong>
 
-    SettingInsertSymbol
-    į
-
-    SettingBackgroundImage
-    &lt;value&gt;C:\Users\..\..\.jpg&lt;/value&gt;
-
-    SettingIcon
-    &lt;value&gt;C:\Users\..\..\.ico&lt;/value&gt;
-
-    SettingTitleText
-    &lt;value&gt;PD&lt;/value&gt;</strong>
-
-(Frequency)
+Frequency:
     <strong>SettingInterval
     150
 
     SettingInfiniteLoop
     False</strong>
 
-(Interface)
-    <strong>SettingDarkMode
-    True
-
-    SettingDarkModeText
-    Lime
-
-    SettingTopMost
-    False
-
-    SettingWordWrap
-    True</strong>
-
-(1 for no opacity)
-    <strong>SettingOpacity
-    0.9</strong>
-
-(Auto saved values when closed)
+Auto saved values when closed:
     <strong>SettingHeight
     268
 
@@ -301,7 +293,7 @@ Right Ctrl key: «
     SettingSplitterDistance
     95
 
-    SettingSplitterWidth
+    SettingSplitterWidth</strong>  (splitter bar thickness)<strong>
     15</strong>
 </pre>
 [Top](https://github.com/dnaspider/PD/wiki/Overview)
