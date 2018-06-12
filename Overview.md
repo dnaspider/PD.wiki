@@ -1,4 +1,4 @@
-<pre><h2>PD v1.3.17</h2></pre>
+<pre><h2>PD v1.4.0</h2></pre>
 ![pd.gif](https://github.com/dnaspider/pd/raw/master/pd.gif)
 <pre><h3>Description:</h3>
     Virtual keyboard assist; Keyboard program.
@@ -8,7 +8,7 @@
     Insert
     Space
     Tab
-    Right Ctrl:    «        (SettingSpecialKey)
+    Right Ctrl:    «        (SettingBracketKey)
     Scroll:        Repeat   (SettingRepeatKey)
 <h3>Basic examples:  (modes)</h3>
 * Bracket mode with auto backspace: Press <strong>Tab</strong> in the text box to auto print <strong>«»</strong>, type <strong>test-</strong>, press <strong>right</strong>, type <strong>Hi!</strong>,
@@ -43,6 +43,15 @@
 * Bracket mode: Save code below to the list box then press <strong>RCtrl</strong> then type <strong>t1</strong> to output <strong>Goodbye</strong>
 
     <strong>«t1»Goodbye</strong>
+
+
+* Open Close Bracket mode scan: Save code below to the list box then press <strong>RCtrl</strong> type <strong>pd</strong> 
+  then press <strong>RCtrl</strong> quickly to output <strong>Hello out there in TV land.</strong>
+  ⚠ SettingOpenCloseBracketModeScan must be set to True
+  ⚠ Not recommended if SettingBracketKey is set to RCtrl but will work if press quickly (change SettingBracketKey to something other than a shift or ctrl key. ex. F4)
+
+    <strong>«pd-»Hello out there in TV land.</strong>
+
 
 
 * Connect Mode: Save code below to the list box then press <strong>RCtrl</strong> then type <strong>t2</strong> for output
@@ -198,11 +207,14 @@ If set to true all bracket codes are ignored. True example: PD > good{bs 4}Legac
     False</strong>
 
 Right Ctrl key: « 
-    <strong>SettingSpecialKey
-    RControlKey
+    <strong>SettingBracketKey
+    RControlKey  </strong>(<a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">List</a>)<strong>
 
     SettingRepeatKey
     Scroll </strong>(scroll lock key)<strong>
+
+    SettingOpenCloseBracketModeScan
+    False </strong>(if set to True, press Rctrl, type the «code», now press Rctrl to scan/run)<strong>
 
     SettingBracketOpen
     «
