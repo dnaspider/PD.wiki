@@ -222,11 +222,11 @@ Interface:
     SettingIcon
     &lt;value&gt;C:\Users\..\..\.ico&lt;/value&gt;
 
-    SettingDarkMode
-    True
-
     SettingClickItemToRun
     False
+
+    SettingDarkMode
+    True
 
     SettingDarkModeText
     Lime
