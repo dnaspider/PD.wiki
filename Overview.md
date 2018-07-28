@@ -225,6 +225,9 @@ Interface:
     SettingDarkMode
     True
 
+    SettingClickItemToRun
+    False
+
     SettingDarkModeText
     Lime
 
